@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>זהר שמות - מהדורת פרופ' רונית מרוז</title><script type="module">import {guardPage} from "./gate.js";guardPage("../index.html")</script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2742'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23e4c27a' font-family='serif'%3E%D7%96%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./legacy.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-plate">
+            <img id="lab-logo" alt="eLijah-Lab, אוניברסיטת חיפה" hidden />
+            <div id="lab-wordmark" class="wordmark" aria-label="eLijah-Lab, University of Haifa">
+              <span class="wm-main"><span class="wm-e">e</span>Lijah<span class="wm-lab">Lab</span></span>
+              <span class="wm-sub">University of Haifa · אוניברסיטת חיפה</span>
+            </div>
+          </div>
+          <h1>יובלי זוהר</h1>
+          <p id="subtitle" class="subtitle">מהדורה סינופטית דיגיטלית - שמות</p>
+        </div>
+
+        <div class="panel compact legacy-local">
+          <label id="label-view-mode">מצב תצוגה</label>
+          <div id="view-mode" class="segmented-mode">
+            <button id="opt-view-synoptic" type="button" data-mode="synoptic" class="seg-btn active">סינופסיס</button>
+            <button id="opt-view-continuous" type="button" data-mode="continuous" class="seg-btn">רציף</button>
+            <button id="opt-view-readings" type="button" data-mode="readings" class="seg-btn">קריאות</button>
+          </div>
+        </div>
+
+        <div class="panel legacy-units">
+          <h2 id="title-units">יחידות</h2>
+          <ul id="unit-list" class="unit-list"></ul>
+        </div>
+
+        <div class="panel compact" id="panel-base-witness">
+          <label id="label-base-witness" for="base-witness">כתב יד בסיס להשוואה</label>
+          <select id="base-witness"></select>
+        </div>
+
+        <div class="panel">
+          <h2 id="title-tools">כלים</h2>
+          <input id="search-box" type="search" placeholder="חיפוש בתוך היחידה הנוכחית" />
+          <button id="load-local-data" type="button">טעינת JSON מקומי</button>
+          <input id="local-data-file" type="file" accept=".json,application/json" hidden />
+          <p id="local-data-status" class="local-data-status"></p>
+          <button id="export-xml" type="button">הורדת XML תקני (TEI)</button>
+          <div class="tool-row">
+            <button id="font-minus" type="button" title="הקטנת גופן הקריאה">A−</button>
+            <button id="font-plus" type="button" title="הגדלת גופן הקריאה">A+</button>
+            <button id="dark-toggle" type="button" title="מצב כהה">◐</button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-view">
+        <header class="main-header">
+          <div class="header-title-row">
+            <div>
+              <h2 id="edition-title">Loading...</h2>
+              <p id="edition-meta"></p>
+            </div>
+            <button id="lang-toggle" class="lang-toggle" type="button">EN</button>
+          </div>
+        </header>
+
+        <section class="main-tabs" id="main-tabs">
+          <button id="tab-unit" class="tab-btn active" type="button">יחידה</button>
+          <button id="tab-families" class="tab-btn" type="button">משפחות</button>
+          <button id="tab-search" class="tab-btn" type="button">חיפוש</button>
+          <button id="tab-witness" class="tab-btn" type="button">עדים</button>
+          <button id="tab-notes" class="tab-btn" type="button">הערות</button>
+          <button id="tab-map" class="tab-btn" type="button">מפת המהדורה</button>
+          <button id="tab-text" class="tab-btn" type="button">תצוגות קודמות</button>
+        </section>
+
+        <section id="unit-hero" class="unit-hero"></section>
+
+        <section class="block-nav" id="block-nav">
+          <div class="nav-buttons">
+            <button type="button" id="nav-first">&lt;&lt;</button>
+            <button type="button" id="nav-prev">&lt;</button>
+            <span id="block-counter" class="block-counter">0 / 0</span>
+            <button type="button" id="nav-next">&gt;</button>
+            <button type="button" id="nav-last">&gt;&gt;</button>
+          </div>
+          <div class="jump-wrap">
+            <label for="block-jump">קפיצה לבלוק</label>
+            <select id="block-jump"></select>
+          </div>
+        </section>
+
+        <section id="unit-view" class="unit-view"></section>
+        <section id="block-timeline" class="block-timeline"></section>
+
+        <section id="marker-legend" class="marker-legend"></section>
+      </main>
+    </div>
+
+    <script src="./main.js" type="module"></script>
+  </body>
+</html>

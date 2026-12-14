@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# The single big JSON (~184MB) is a local working file; GitHub rejects files over 100MB.
+# The published data is data/index.json + data/units/*.json (see README).
+data/shemot.synoptic.json

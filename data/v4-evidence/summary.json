@@ -1,0 +1,17 @@
+{
+  "units": 53,
+  "blocks": 3507,
+  "rows": 59377,
+  "tokens": 398624,
+  "referenceOccurrences": 9955,
+  "orderNotes": 188,
+  "redOrPageParts": 14370,
+  "folioCandidates": 5677,
+  "sectionLabels": 706,
+  "collisionUnitWitnesses": 142,
+  "lexicalTokens": 340995,
+  "dictionaryCandidates": 31401,
+  "suffixOnly": 70935,
+  "speechCandidates": 1008,
+  "conceptCandidates": 3706
+}

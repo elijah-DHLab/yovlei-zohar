@@ -1,0 +1,1579 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="u050" xml:lang="arc">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>יובלי זוהר – שמות – נ הרועה בשושנים–ב(מדרש הנעלם)</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Digital working edition based on Ronit Meroz, Yovlei Zohar, Tel Aviv University Press, 2019; source files December 2023. Copyright Ronit Meroz and Tel Aviv University Press; distribution requires explicit permission according to the supplied introduction.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.docx</title>
+        </bibl>
+        <listWit>
+          <witness xml:id="w-MR" n="MR">דפוס מרגליות</witness>
+          <witness xml:id="w-MN" n="MN">דפוס מנטובה</witness>
+          <witness xml:id="w-CR" n="CR">דפוס קרמונה</witness>
+          <witness xml:id="w-N37" n="N37">ניו יורק, ביה"ל 1918</witness>
+          <witness xml:id="w-LY3" n="LY3">ליון 12</witness>
+          <witness xml:id="w-O3" n="O3">אוקספורד בודלי 1884</witness>
+          <witness xml:id="w-P5" n="P5">פריז 782</witness>
+          <witness xml:id="w-O2" n="O2">אוקספורד, בודלי 1564</witness>
+          <witness xml:id="w-O17" n="O17">אוקספורד, בודלי 2514</witness>
+          <witness xml:id="w-CT2" n="CT2">קיימברידג', טריניטי קולג' 44 18</witness>
+          <witness xml:id="w-N41" n="N41">ניו יורק, ביה"ל 1930</witness>
+          <witness xml:id="w-CT1" n="CT1">קיימברידג', טריניטי קולג' 140 12</witness>
+          <witness xml:id="w-V16" n="V16">וטיקן, ניאופיטי 23</witness>
+          <witness xml:id="w-N47" n="N47">ניו יורק, ביה"ל 2076</witness>
+          <witness xml:id="w-MU5" n="MU5">מינכן 20</witness>
+          <witness xml:id="w-Z2" n="Z2">ציריך, היידלברג 83</witness>
+          <witness xml:id="w-MS5" n="MS5">מוסקבה, גינצבורג 293</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Block-level parallel segmentation; readings are imported, not critically established. No lemma is privileged. Alignment gaps do not establish material lacunae. Source emphasis, colour and alignment tabs recovered directly from converted Word paragraphs where a matching witness and reading are unambiguous; remaining rows retain the v5 import. Tabs belong to the editorial score, not the manuscript. Footnote text preserved from the previous import. Source section labels retained; remaining uncertainties are recorded in the audit. Source order follows alignment, not reconstructed manuscript order.</p>
+      </editorialDecl>
+      <variantEncoding method="parallel-segmentation" location="internal"/>
+    </encodingDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="unit" n="נ" xml:id="u050-unit">
+        <head>הרועה בשושנים–ב(מדרש הנעלם)</head>
+        <div type="editorial-introduction">
+          <p>(מהדורת מרגליות,ח"ב, כ ע"ב;§שעבמהדורת הסולם)</p>
+          <p>היחידה העומדת לפנינו,יחידהנ,נמנית עם קבוצת הפסקאות הדו-לשוניות ('מדרשו של ר' יצחק').</p>
+          <p>קבוצהזו מתאפיינת בכך שאפשר למצוא בהגרסאות שהן עבריות יותר, ואחרות שהן ארמיות יותר.עם זאת, לעתים הגבולות בין הגרסאות אינם חדים.</p>
+          <p>
+            <seg type="source-markup" rend="import-supplied">[436;שע]</seg>
+          </p>
+          <p>בגרסה אשל קבוצת הפסקאות הדו-לשוניות בולטות המלים העבריות ולעתים היא כמעט כולה עברית.</p>
+          <p>גרסה בשל קבוצת פסקאות זוהיא בעיקרה ארמית.גרסה בנחלקתלעתים קרובותלשלוש קבוצות–משנה, אשר כל אחת מהן תרגמה את המקור העברי באופן בלתי תלוי בחברתה. ההבדלים ניכרים הן בשאלה כמה מן הטקסט תורגם והן בשאלה כיצד תורגם.יש להדגיש כיבקבוצת–המשנהב3(הכוללת את דפוס קרמונה בלבד)ניכרתהמידה הפחותה ביותר של תרגום לארמית, ולעתים קרובות היא זהה לגרסה א.</p>
+          <p>גרסה ב2: דפוס מרגליות,Mr,ח"ב, כא ע"ב</p>
+          <p>גרסה ב2: דפוס מנטובה,ח"ב, כא ע"ב</p>
+          <p>גרסה ב3: דפוסקרמונה,Cr,ח"ב,טור לה</p>
+          <p>גרסהא:ניו יורק, ביה"ל,N37, עמ'2ב</p>
+          <p>גרסהא: ליון 12 ,Ly3, עמ'17א</p>
+          <p>גרסהא: אוקספורד, בודלי 1884,O3, עמ'194א</p>
+          <p>גרסהא:פריס 782,P5, עמ'313א</p>
+          <p>גרסהא: אוקספורד, בודלי 1564,O2, עמ'211ב</p>
+          <p>גרסהא:אוקספורד,בודלי 2514,O17,עמ'13ב</p>
+          <p>גרסהא: קיימברידג', טריניטי קולג' 44 18,Ct2, עמ'19א–ב</p>
+          <p>גרסהא: ניו יורק, ביה"ל 1930, 41N, עמ'23א</p>
+          <p>גרסהא: קיימברידג', טריניטי קולג' 140 12,Ct1, עמ'173א</p>
+          <p>גרסהא: וטיקן, ניאופיטי 23, 16V, עמ'90א</p>
+          <p>גרסהא: ניו יורק, ביה"ל 2076,N47, עמ'22ב</p>
+          <p>גרסה ב1:מינכן 20,Mu5, עמ'231א</p>
+          <p>גרסה ב1: ציריך, היידלברג 83,Z2,33א</p>
+          <p>גרסה ב1:מוסקבה,גינצבורג 293,Ms5עמ'22א</p>
+        </div>
+        <div type="aligned-text">
+          <milestone unit="section" n="[436;שע]"/>
+          <p n="1" xml:id="u050-b1">
+            <app type="alignment-block">
+              <rdg wit="#w-MR" xml:id="u050-b1-w-MR" n="3711"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב]</seg><seg type="editorial-alignment-tab">					</seg><seg type="source-markup" rend="color-000000">דבר אחר </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold color-000000">דודי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold color-000000">לי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold color-000000">ואני </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold color-000000">לו </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-000000">הרועה</seg><note type="editorial" n="113">הרועה] כאן ולהלן, במסורה: הרֹעה.</note><seg type="source-markup" rend="import-bold color-000000"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold color-000000">בשושנים</seg><seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]</rdg>
+              <rdg wit="#w-MN" xml:id="u050-b1-w-MN" n="3712"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב]</seg><seg type="editorial-alignment-tab">						</seg>ד"א <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">דודי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">ואני </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו </seg><seg type="editorial-alignment-tab">	</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים </seg>|<seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]</rdg>
+              <rdg wit="#w-CR" xml:id="u050-b1-w-CR" n="3713"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב] [טל"ה]</seg><seg type="editorial-alignment-tab">			</seg>ד"א<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">דודי | </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">ואני</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">לו</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">	</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז] </rdg>
+              <rdg wit="#w-N37" xml:id="u050-b1-w-N37" n="3714"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב] [2ב]</seg><seg type="editorial-alignment-tab">				</seg>ד"א <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">דודי | </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">ואני </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו </seg><seg type="editorial-alignment-tab">	</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]</rdg>
+              <rdg wit="#w-LY3" xml:id="u050-b1-w-LY3" n="3715"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב] [17א]</seg><seg type="editorial-alignment-tab">			</seg>ד"א<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">דודי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">לי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">ואני</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו</seg><seg type="editorial-alignment-tab">		</seg>הרועה<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]</rdg>
+              <rdg wit="#w-O3" xml:id="u050-b1-w-O3" n="3716"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב] [194א]</seg><seg type="editorial-alignment-tab">			</seg>ד"א<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">דודי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">לי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">ואני</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו</seg><seg type="editorial-alignment-tab">		</seg>----------------------<seg type="editorial-alignment-tab">	</seg> וגו'<seg type="editorial-alignment-tab">		</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-P5" xml:id="u050-b1-w-P5" n="3717"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב] [313א]</seg><seg type="editorial-alignment-tab">			</seg>ד"א <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">דודי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">ואני </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו </seg><seg type="editorial-alignment-tab">	</seg>הרועה <seg type="editorial-alignment-tab">		</seg>בששנים<note type="editorial" n="114">בששנים] במסורה: בשושנים.</note><seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]</rdg>
+              <rdg wit="#w-O2" xml:id="u050-b1-w-O2" n="3718"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב] [211ב]</seg><seg type="editorial-alignment-tab">			</seg>ד"א <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">דודי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">ואני </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו </seg><seg type="editorial-alignment-tab">	</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]</rdg>
+              <rdg wit="#w-O17" xml:id="u050-b1-w-O17" n="3719"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב] [13ב]</seg><seg type="editorial-alignment-tab">				</seg>ד"א <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">דודי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">ואני </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו </seg><seg type="editorial-alignment-tab">	</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg> |<seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]</rdg>
+              <rdg wit="#w-CT2" xml:id="u050-b1-w-CT2" n="3720"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב] [19א]</seg><seg type="editorial-alignment-tab">			</seg>ד"א<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">דודי </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לי |</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">ואני </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו</seg> <seg type="editorial-alignment-tab">	</seg>----------------------<seg type="editorial-alignment-tab">	</seg> וגו'<seg type="editorial-alignment-tab">		</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-N41" xml:id="u050-b1-w-N41" n="3721"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב]</seg> <seg type="source-markup" rend="color-FF0000 possible-page-marker">[23א]</seg><seg type="editorial-alignment-tab">			</seg>ד"א<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">דודי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">לי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">ואני</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו</seg><seg type="editorial-alignment-tab">		</seg>----------------------<seg type="editorial-alignment-tab">	</seg> וגו'<seg type="editorial-alignment-tab">		</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-CT1" xml:id="u050-b1-w-CT1" n="3722"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב] [173א]</seg><seg type="editorial-alignment-tab">			</seg>ד"א<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">דודי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">לי</seg><seg type="editorial-alignment-tab">		</seg>----------------------------------<seg type="editorial-alignment-tab">	</seg> כו'<seg type="editorial-alignment-tab">		</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-V16" xml:id="u050-b1-w-V16" n="3723"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב] [90א]</seg><seg type="editorial-alignment-tab">			</seg>ד"א<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">דודי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">לי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">ואני</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו</seg><seg type="editorial-alignment-tab">		</seg>הרועה<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">|</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-N47" xml:id="u050-b1-w-N47" n="3724"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב] [22ב]</seg><seg type="editorial-alignment-tab">				</seg>ד"א<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">דודי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">לי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">ואני</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו</seg><seg type="editorial-alignment-tab">		</seg>הרועה<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">|</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-MU5" xml:id="u050-b1-w-MU5" n="3725"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב]</seg> <seg type="source-markup" rend="color-FF0000 possible-page-marker">[231א]</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">  </seg>דבר<seg type="editorial-alignment-tab">	</seg>אחר<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">דודי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">לי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">ואני</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו</seg><seg type="editorial-alignment-tab">		</seg>הרועה<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-Z2" xml:id="u050-b1-w-Z2" n="3726"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ ע"ב]</seg> <seg type="source-markup" rend="color-FF0000 possible-page-marker">[33א]</seg><seg type="editorial-alignment-tab">			</seg>ד"א<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">דודי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">לי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">ואני</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו</seg><seg type="editorial-alignment-tab">		</seg>הרועה<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg> |<seg type="editorial-alignment-tab">				</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-MS5" xml:id="u050-b1-w-MS5" n="3727"><seg type="source-markup" rend="color-FF0000 possible-page-marker">[</seg><seg type="source-markup" rend="import-bold color-FF0000 possible-page-marker">מ </seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">כ</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-FF0000 possible-page-marker">ע"ב]</seg> <seg type="source-markup" rend="color-FF0000 possible-page-marker">[22א]</seg><seg type="editorial-alignment-tab">				</seg>ד"א<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">דודי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">לי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">ואני</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">לו</seg><seg type="editorial-alignment-tab">		</seg>----------------------<seg type="editorial-alignment-tab">	</seg>וכו'<seg type="editorial-alignment-tab">		</seg>[שי"ש<seg type="editorial-alignment-tab">	</seg>ב<seg type="editorial-alignment-tab">	</seg>טז]<seg type="editorial-alignment-tab">	</seg></rdg>
+            </app>
+          </p>
+          <p n="2" xml:id="u050-b2">
+            <app type="alignment-block">
+              <rdg wit="#w-MR" xml:id="u050-b2-w-MR" n="3730">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-000000">קוצין</seg>
+                <seg type="source-markup" rend="color-000000"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-000000">מצויין</seg>
+                <seg type="source-markup" rend="color-000000"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בתוכם</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אף</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+              </rdg>
+              <rdg wit="#w-MN" xml:id="u050-b2-w-MN" n="3731"><seg type="source-markup" rend="color-0000FF">מה </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">השושנים </seg><seg type="editorial-alignment-tab">		</seg>קוצין <seg type="editorial-alignment-tab">			</seg>מצויין<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">בתוכם </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אף </seg><seg type="editorial-alignment-tab">						</seg></rdg>
+              <rdg wit="#w-CR" xml:id="u050-b2-w-CR" n="3732"><seg type="source-markup" rend="color-0000FF">מה</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">השושנים</seg><seg type="editorial-alignment-tab">		</seg>קוצין<seg type="editorial-alignment-tab">			</seg>מצויין<seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">בתוכם</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אף</seg><seg type="editorial-alignment-tab">						</seg></rdg>
+              <rdg wit="#w-N37" xml:id="u050-b2-w-N37" n="3733">
+                <seg type="source-markup" rend="color-0000FF">מה </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ה</seg>
+                <seg type="source-markup" rend="color-0000FF">קוצי</seg>
+                <seg type="source-markup" rend="color-0000FF">ם</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">מצויי</seg>
+                <seg type="source-markup" rend="color-0000FF">ם</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בתוכם </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אף </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-LY3" xml:id="u050-b2-w-LY3" n="3734">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">מצויים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בתוכם</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אף</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-O3" xml:id="u050-b2-w-O3" n="3735"><seg type="source-markup" rend="color-0000FF">מה</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">השושנים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">קוצים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">|  </seg><seg type="editorial-alignment-tab">	</seg>מצויין<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">בתוכם</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אף</seg><seg type="editorial-alignment-tab">						</seg></rdg>
+              <rdg wit="#w-P5" xml:id="u050-b2-w-P5" n="3736"><seg type="source-markup" rend="color-0000FF">מה </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg> <seg type="editorial-alignment-tab">		</seg>| <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-underline">הקוצין</seg> <seg type="editorial-alignment-tab">		</seg>מצויין <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתוכם </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אף</seg></rdg>
+              <rdg wit="#w-O2" xml:id="u050-b2-w-O2" n="3737">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">מצויים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בתוכם</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אף</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-O17" xml:id="u050-b2-w-O17" n="3738">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">מצויים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בתוכם</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אף</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-CT2" xml:id="u050-b2-w-CT2" n="3739">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">קוצים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">מצויים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בת</seg>
+                <seg type="source-markup" rend="color-0000FF">{</seg>
+                <seg type="source-markup" rend="color-0000FF">ו</seg>
+                <seg type="source-markup" rend="color-0000FF">}</seg>
+                <seg type="source-markup" rend="color-0000FF">כם</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אף</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-N41" xml:id="u050-b2-w-N41" n="3740">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">קוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">מצויים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בתוכם</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אף</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-CT1" xml:id="u050-b2-w-CT1" n="3741">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">מצויים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בתוכם</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אף</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-V16" xml:id="u050-b2-w-V16" n="3742">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">מצויים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בתוכם</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אף</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-N47" xml:id="u050-b2-w-N47" n="3743"><gap reason="placeholder-dash"/>------------------------------------------------------------
+  </rdg>
+              <rdg wit="#w-MU5" xml:id="u050-b2-w-MU5" n="3744"><seg type="source-markup" rend="import-underline">ומה</seg><seg type="editorial-alignment-tab">		</seg>ורדין<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="color-0000FF">הקוצים</seg><seg type="editorial-alignment-tab">		</seg>מצויין<seg type="editorial-alignment-tab">		</seg>|<seg type="editorial-alignment-tab">	</seg>ביניהון<seg type="editorial-alignment-tab">		</seg>אוף<seg type="editorial-alignment-tab">		</seg>הכי<seg type="editorial-alignment-tab">				</seg></rdg>
+              <rdg wit="#w-Z2" xml:id="u050-b2-w-Z2" n="3745">מה<seg type="editorial-alignment-tab">		</seg>ורדין<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="import-underline">הקוצין</seg><seg type="editorial-alignment-tab">		</seg>מצויין<seg type="editorial-alignment-tab">			</seg>ביניהון<seg type="editorial-alignment-tab">		</seg>אוף<seg type="editorial-alignment-tab">		</seg>הכי<seg type="editorial-alignment-tab">			</seg></rdg>
+              <rdg wit="#w-MS5" xml:id="u050-b2-w-MS5" n="3746">מה<seg type="editorial-alignment-tab">		</seg>ורדין<seg type="editorial-alignment-tab">		</seg>|<seg type="editorial-alignment-tab">		</seg>קוצין<seg type="editorial-alignment-tab">			</seg>מצויין<seg type="editorial-alignment-tab">			</seg>ביניהון<seg type="editorial-alignment-tab">		</seg>אוף<seg type="editorial-alignment-tab">		</seg>הכי<seg type="editorial-alignment-tab">				</seg></rdg>
+            </app>
+          </p>
+          <p n="3" xml:id="u050-b3">
+            <app type="alignment-block">
+              <rdg wit="#w-MR" xml:id="u050-b3-w-MR" n="3749"><seg type="source-markup" rend="color-0000FF">הקדוש ברוך הוא </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">מנהיג </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ורשעים</seg><seg type="editorial-alignment-tab">			</seg>------------------------</rdg>
+              <rdg wit="#w-MN" xml:id="u050-b3-w-MN" n="3750"><seg type="source-markup" rend="color-0000FF">הקב"ה </seg><seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="color-0000FF">מנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ורשעים</seg><seg type="editorial-alignment-tab">			</seg>-----------------------</rdg>
+              <rdg wit="#w-CR" xml:id="u050-b3-w-CR" n="3751"><seg type="source-markup" rend="import-underline color-0000FF">קב"ה</seg><seg type="editorial-alignment-tab">					</seg><seg type="source-markup" rend="color-0000FF">מנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ורשעים </seg><seg type="editorial-alignment-tab">			</seg>------------------------</rdg>
+              <rdg wit="#w-N37" xml:id="u050-b3-w-N37" n="3752"><seg type="source-markup" rend="color-0000FF">הב"ה </seg><seg type="editorial-alignment-tab">					</seg><seg type="source-markup" rend="color-0000FF">מנהיג </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|  </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">בצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">וברשעים</seg><seg type="editorial-alignment-tab">		</seg>------------------------</rdg>
+              <rdg wit="#w-LY3" xml:id="u050-b3-w-LY3" n="3753"><seg type="source-markup" rend="color-0000FF">הב"ה</seg><seg type="editorial-alignment-tab">					</seg><seg type="source-markup" rend="color-0000FF">מנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ורשעים</seg><seg type="editorial-alignment-tab">			</seg>------------------------<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-O3" xml:id="u050-b3-w-O3" n="3754"><seg type="source-markup" rend="color-0000FF">הקב"ה</seg><seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="color-0000FF">מנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ורשעים</seg><seg type="editorial-alignment-tab">		</seg>|<seg type="editorial-alignment-tab">	</seg>------------------------<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-P5" xml:id="u050-b3-w-P5" n="3755"><seg type="source-markup" rend="import-underline color-0000FF">קב"ה</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">					</seg><seg type="source-markup" rend="color-0000FF">מנהיג </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ורשעים</seg> <seg type="editorial-alignment-tab">		</seg>|<seg type="editorial-alignment-tab">	</seg>------------------------</rdg>
+              <rdg wit="#w-O2" xml:id="u050-b3-w-O2" n="3756"><seg type="source-markup" rend="color-0000FF">הב"ה </seg><seg type="editorial-alignment-tab">					</seg><seg type="source-markup" rend="color-0000FF">מנהיג | </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">וברשעים</seg><seg type="editorial-alignment-tab">		</seg>------------------------<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-O17" xml:id="u050-b3-w-O17" n="3757"><seg type="source-markup" rend="color-0000FF">הב"ה </seg><seg type="editorial-alignment-tab">					</seg><seg type="source-markup" rend="color-0000FF">מנהיג </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">וברשעים</seg><seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg>------------------------<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-CT2" xml:id="u050-b3-w-CT2" n="3758"><seg type="source-markup" rend="color-0000FF">הקב"ה </seg><seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="color-0000FF">מנהיג </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">| </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">בצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ורשעים</seg><seg type="editorial-alignment-tab">			</seg>------------------------<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-N41" xml:id="u050-b3-w-N41" n="3759"><seg type="source-markup" rend="color-0000FF">הקב"ה</seg><seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="color-0000FF">מנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ורשעים</seg><seg type="editorial-alignment-tab">			</seg>------------------------<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-CT1" xml:id="u050-b3-w-CT1" n="3760"><seg type="source-markup" rend="color-0000FF">הקב"ה</seg><seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="color-0000FF">מנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">את</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">וברשעים</seg> <seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg>------------------------</rdg>
+              <rdg wit="#w-V16" xml:id="u050-b3-w-V16" n="3761"><seg type="source-markup" rend="color-0000FF">הב"ה</seg><seg type="editorial-alignment-tab">					</seg><seg type="source-markup" rend="color-0000FF">מנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ורשעים</seg><seg type="editorial-alignment-tab">		</seg>|<seg type="editorial-alignment-tab">	</seg>------------------------</rdg>
+              <rdg wit="#w-N47" xml:id="u050-b3-w-N47" n="3762"><gap reason="placeholder-dash"/>----------------------------------------------------------------------------------------------------
+  </rdg>
+              <rdg wit="#w-MU5" xml:id="u050-b3-w-MU5" n="3763">קב"ה<seg type="editorial-alignment-tab">					</seg>מדבר<seg type="editorial-alignment-tab">		</seg>---<seg type="editorial-alignment-tab">		</seg>עלמיה<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">וברשעים</seg><seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg>מצדיקי<seg type="editorial-alignment-tab">		</seg>אשתמודען</rdg>
+              <rdg wit="#w-Z2" xml:id="u050-b3-w-Z2" n="3764">קב"ה<seg type="editorial-alignment-tab">					</seg>מדבר<seg type="editorial-alignment-tab">		</seg>---<seg type="editorial-alignment-tab">		</seg>עלמיה<seg type="editorial-alignment-tab">		</seg>בצדיקי<seg type="editorial-alignment-tab">			</seg>וברשיעי<seg type="editorial-alignment-tab">		</seg>|<seg type="editorial-alignment-tab">	</seg>מצדיקי<seg type="editorial-alignment-tab">		</seg>אשתמודען</rdg>
+              <rdg wit="#w-MS5" xml:id="u050-b3-w-MS5" n="3765">קב"ה<seg type="editorial-alignment-tab">					</seg>מדבר<seg type="editorial-alignment-tab">		</seg>---<seg type="editorial-alignment-tab">		</seg>עלמיה<seg type="editorial-alignment-tab">		</seg>בצדיקי<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-underline">ורשיעי</seg><seg type="editorial-alignment-tab">			</seg>מצדיקי<seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-underline">אשתמודעאן</seg></rdg>
+            </app>
+          </p>
+          <p n="4" xml:id="u050-b4">
+            <app type="alignment-block">
+              <rdg wit="#w-MR" xml:id="u050-b4-w-MR" n="3768">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="source-markup" rend="color-0000FF">| </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">מתקיימין</seg>
+              </rdg>
+              <rdg wit="#w-MN" xml:id="u050-b4-w-MN" n="3769">
+                <seg type="source-markup" rend="color-0000FF">מה </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">מתקיימין </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-CR" xml:id="u050-b4-w-CR" n="3770">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">מתקיימין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-N37" xml:id="u050-b4-w-N37" n="3771">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-LY3" xml:id="u050-b4-w-LY3" n="3772">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-O3" xml:id="u050-b4-w-O3" n="3773">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-P5" xml:id="u050-b4-w-P5" n="3774">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הששנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הששנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------</seg>
+              </rdg>
+              <rdg wit="#w-O2" xml:id="u050-b4-w-O2" n="3775">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-O17" xml:id="u050-b4-w-O17" n="3776">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-CT2" xml:id="u050-b4-w-CT2" n="3777">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושני</seg>
+                <seg type="source-markup" rend="color-0000FF">' </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-N41" xml:id="u050-b4-w-N41" n="3778">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-CT1" xml:id="u050-b4-w-CT1" n="3779">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-V16" xml:id="u050-b4-w-V16" n="3780">
+                <seg type="source-markup" rend="color-0000FF">מה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">השושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הקוצים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-N47" xml:id="u050-b4-w-N47" n="3781"><seg type="source-markup" rend="color-0000FF">מה</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">השושנים    &lt;אלמלא&gt;</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">הקוצים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">מצויים</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">בתוכם</seg><seg type="editorial-alignment-tab">	</seg>א{..}<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">----------</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-MU5" xml:id="u050-b4-w-MU5" n="3782"><gap reason="placeholder-dash"/>---------------------------------------------------------------------------------------------
+  </rdg>
+              <rdg wit="#w-Z2" xml:id="u050-b4-w-Z2" n="3783"><gap reason="placeholder-dash"/>---------------------------------------------------------------------------------------------</rdg>
+              <rdg wit="#w-MS5" xml:id="u050-b4-w-MS5" n="3784"><gap reason="placeholder-dash"/>---------------------------------------------------------------------------------------------</rdg>
+            </app>
+          </p>
+          <p n="5" xml:id="u050-b5">
+            <app type="alignment-block">
+              <rdg wit="#w-MR" xml:id="u050-b5-w-MR" n="3787">
+                <seg type="source-markup" rend="color-0000FF">כך</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הרשעים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הצדיקים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ניכרים</seg>
+              </rdg>
+              <rdg wit="#w-MN" xml:id="u050-b5-w-MN" n="3788">
+                <seg type="source-markup" rend="color-0000FF">כך </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הרשעים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הצדיקים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">נ</seg>
+                <seg type="source-markup" rend="color-0000FF">כרים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-CR" xml:id="u050-b5-w-CR" n="3789">
+                <seg type="source-markup" rend="color-0000FF">כך</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אלמלא</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הרשעי</seg>
+                <seg type="source-markup" rend="color-0000FF">'</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הצדיקים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">נכרים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-N37" xml:id="u050-b5-w-N37" n="3790"><seg type="source-markup" rend="import-underline color-0000FF">אף</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אלמלא </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הרשעים</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">אין </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg> <seg type="editorial-alignment-tab">		</seg>------<seg type="editorial-alignment-tab">		</seg></rdg>
+              <rdg wit="#w-LY3" xml:id="u050-b5-w-LY3" n="3791"><seg type="source-markup" rend="color-0000FF">כך</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">אלמלא</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הרשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg>------<seg type="editorial-alignment-tab">		</seg></rdg>
+              <rdg wit="#w-O3" xml:id="u050-b5-w-O3" n="3792"><seg type="source-markup" rend="color-0000FF">כך </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אלמלא</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הרשעי' </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">אין</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg>------<seg type="editorial-alignment-tab">		</seg></rdg>
+              <rdg wit="#w-P5" xml:id="u050-b5-w-P5" n="3793"><seg type="source-markup" rend="import-underline color-0000FF">אף</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אלמלא </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הרשעים </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">אין </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">| </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg>------</rdg>
+              <rdg wit="#w-O2" xml:id="u050-b5-w-O2" n="3794"><seg type="source-markup" rend="import-underline color-0000FF">אף</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אלמלא </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הרשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg>------<seg type="editorial-alignment-tab">		</seg></rdg>
+              <rdg wit="#w-O17" xml:id="u050-b5-w-O17" n="3795"><seg type="source-markup" rend="import-underline color-0000FF">אף</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אלמלא </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הרשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg> <seg type="editorial-alignment-tab">		</seg>------<seg type="editorial-alignment-tab">		</seg></rdg>
+              <rdg wit="#w-CT2" xml:id="u050-b5-w-CT2" n="3796"><seg type="source-markup" rend="color-0000FF">כך </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אלמלא </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הרשעי' </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">| </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">אין </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים </seg><seg type="editorial-alignment-tab">		</seg>------<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-N41" xml:id="u050-b5-w-N41" n="3797"><seg type="source-markup" rend="color-0000FF">כך </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אלמלא</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הרשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg>------<seg type="editorial-alignment-tab">		</seg></rdg>
+              <rdg wit="#w-CT1" xml:id="u050-b5-w-CT1" n="3798"><seg type="source-markup" rend="import-underline color-0000FF">אף</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אלמלא</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הרשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg> <seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg>------<seg type="editorial-alignment-tab">		</seg></rdg>
+              <rdg wit="#w-V16" xml:id="u050-b5-w-V16" n="3799"><seg type="source-markup" rend="color-0000FF">כך </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אלמלא</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הרשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg>------<seg type="editorial-alignment-tab">		</seg></rdg>
+              <rdg wit="#w-N47" xml:id="u050-b5-w-N47" n="3800"><seg type="source-markup" rend="color-0000FF">כך</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אלמלא</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הרשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg>------</rdg>
+              <rdg wit="#w-MU5" xml:id="u050-b5-w-MU5" n="3801"><gap reason="placeholder-dash"/>----------------------------------------------------------</rdg>
+              <rdg wit="#w-Z2" xml:id="u050-b5-w-Z2" n="3802"><gap reason="placeholder-dash"/>----------------------------------------------------------</rdg>
+              <rdg wit="#w-MS5" xml:id="u050-b5-w-MS5" n="3803"><gap reason="placeholder-dash"/>----------------------------------------------------------</rdg>
+            </app>
+          </p>
+          <p n="6" xml:id="u050-b6">
+            <app type="alignment-block">
+              <rdg wit="#w-MR" xml:id="u050-b6-w-MR" n="3806">
+                <seg type="source-markup" rend="color-000000">דאמר</seg>
+                <seg type="source-markup" rend="color-000000"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-000000">רבי</seg>
+                <seg type="source-markup" rend="color-000000"> </seg>
+                <seg type="source-markup" rend="color-000000">| </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-000000">יהודה</seg>
+                <seg type="source-markup" rend="color-000000"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">במה</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הצדיקים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ניכרים</seg>
+              </rdg>
+              <rdg wit="#w-MN" xml:id="u050-b6-w-MN" n="3807">דא"ר <seg type="editorial-alignment-tab">			</seg>יהודה<seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">במה </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">נכרים</seg></rdg>
+              <rdg wit="#w-CR" xml:id="u050-b6-w-CR" n="3808">דא"ר<seg type="editorial-alignment-tab">			</seg>יהודה<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">  {</seg><seg type="source-markup" rend="import-underline color-0000FF">כ}מה</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">נכרים</seg></rdg>
+              <rdg wit="#w-N37" xml:id="u050-b6-w-N37" n="3809">דא"ר<seg type="editorial-alignment-tab">	</seg> <seg type="editorial-alignment-tab">		</seg>יהודה <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">במה </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ניכרים</seg></rdg>
+              <rdg wit="#w-LY3" xml:id="u050-b6-w-LY3" n="3810">דא"ר<seg type="editorial-alignment-tab">			</seg>יהודה <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">במה</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ניכרים </seg></rdg>
+              <rdg wit="#w-O3" xml:id="u050-b6-w-O3" n="3811">דא"ר<seg type="editorial-alignment-tab">			</seg>יהודה <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">במה</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקי'</seg><seg type="editorial-alignment-tab">			</seg>ניכרין <seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-P5" xml:id="u050-b6-w-P5" n="3812">דא"ר <seg type="editorial-alignment-tab">			</seg>יהודה <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">במה </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקי' </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ניכרים</seg></rdg>
+              <rdg wit="#w-O2" xml:id="u050-b6-w-O2" n="3813">דא"ר <seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg> <seg type="editorial-alignment-tab">	</seg>יהודה <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">במה </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ניכרים</seg></rdg>
+              <rdg wit="#w-O17" xml:id="u050-b6-w-O17" n="3814">דא"ר <seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg> <seg type="editorial-alignment-tab">	</seg>יהודה <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">במה </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ניכרים</seg></rdg>
+              <rdg wit="#w-CT2" xml:id="u050-b6-w-CT2" n="3815">דא"ר <seg type="editorial-alignment-tab">			</seg>יהודה <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-underline color-0000FF">כמה</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">צדיקי'</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">נכרים</seg></rdg>
+              <rdg wit="#w-N41" xml:id="u050-b6-w-N41" n="3816">דאמר<seg type="editorial-alignment-tab">	</seg>ר'<seg type="editorial-alignment-tab">			</seg>יהודה <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">במה</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">צדיקים</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">נכרים </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg></rdg>
+              <rdg wit="#w-CT1" xml:id="u050-b6-w-CT1" n="3817">דא"ר<seg type="editorial-alignment-tab">			</seg>יהודה <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">במה</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">נכרים </seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-V16" xml:id="u050-b6-w-V16" n="3818">דא"ר<seg type="editorial-alignment-tab">			</seg>יהודה <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">במה</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ניכרים </seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-N47" xml:id="u050-b6-w-N47" n="3819">דא"ר<seg type="editorial-alignment-tab">			</seg>יהודה <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">במה</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">נכרים </seg></rdg>
+              <rdg wit="#w-MU5" xml:id="u050-b6-w-MU5" n="3820"><gap reason="placeholder-dash"/>-----------------------------------------------------</rdg>
+              <rdg wit="#w-Z2" xml:id="u050-b6-w-Z2" n="3821"><gap reason="placeholder-dash"/>-----------------------------------------------------</rdg>
+              <rdg wit="#w-MS5" xml:id="u050-b6-w-MS5" n="3822"><gap reason="placeholder-dash"/>-----------------------------------------------------</rdg>
+            </app>
+          </p>
+          <p n="7" xml:id="u050-b7">
+            <app type="alignment-block">
+              <rdg wit="#w-MR" xml:id="u050-b7-w-MR" n="3825">
+                <seg type="source-markup" rend="color-0000FF">מתוך</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שיש</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעים</seg>
+                <seg type="source-markup" rend="color-000000"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-000000">דאלמלא</seg>
+                <seg type="source-markup" rend="color-000000"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הצדיקים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ניכרים</seg>
+              </rdg>
+              <rdg wit="#w-MN" xml:id="u050-b7-w-MN" n="3826"><seg type="source-markup" rend="color-0000FF">מתוך</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">שיש </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">רשעים </seg><seg type="editorial-alignment-tab">		</seg>דאלמלא<seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">רשעים</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">אין </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">נכרים</seg></rdg>
+              <rdg wit="#w-CR" xml:id="u050-b7-w-CR" n="3827"><seg type="source-markup" rend="color-0000FF">מתוך</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">שיש</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">רשעים</seg><seg type="editorial-alignment-tab">		</seg>דאלמלא<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">רשעי'</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">אין </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">נכרים </seg></rdg>
+              <rdg wit="#w-N37" xml:id="u050-b7-w-N37" n="3828"><seg type="source-markup" rend="color-0000FF">מתוך</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">שיש</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">רשעים</seg> <seg type="editorial-alignment-tab">		</seg>דאלמלא <seg type="editorial-alignment-tab">	</seg>| <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-underline color-0000FF">הרשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ניכרים</seg></rdg>
+              <rdg wit="#w-LY3" xml:id="u050-b7-w-LY3" n="3829">
+                <seg type="source-markup" rend="color-0000FF">מתוך</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שיש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שאלמלא</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">צדיקים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ניכרים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-O3" xml:id="u050-b7-w-O3" n="3830"><seg type="source-markup" rend="color-0000FF">מתוך</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">שיש</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">רשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">שאלמלא</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">רשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקי'</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-underline">נכרין</seg> <seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-P5" xml:id="u050-b7-w-P5" n="3831"><seg type="source-markup" rend="color-0000FF">מתוך </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">שיש </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">רשעים</seg> <seg type="editorial-alignment-tab">		</seg>דאלמלא <seg type="editorial-alignment-tab">	</seg>| <seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">רשעים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקי'</seg> <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline">ניכרין</seg></rdg>
+              <rdg wit="#w-O2" xml:id="u050-b7-w-O2" n="3832"><seg type="source-markup" rend="color-0000FF">מתוך</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">שיש </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">רשעים </seg><seg type="editorial-alignment-tab">		</seg>דאלמלא<seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">הרשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ניכרים </seg></rdg>
+              <rdg wit="#w-O17" xml:id="u050-b7-w-O17" n="3833"><seg type="source-markup" rend="color-0000FF">מתוך</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">שיש </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">רשעים</seg> <seg type="editorial-alignment-tab">		</seg>דאלמלא <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">הרשעים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">אין</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">הצדיקים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">ניכרים</seg><seg type="editorial-alignment-tab">	</seg>|</rdg>
+              <rdg wit="#w-CT2" xml:id="u050-b7-w-CT2" n="3834">
+                <seg type="source-markup" rend="color-0000FF">מתוך</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שיש</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעי</seg>
+                <seg type="source-markup" rend="color-0000FF">' </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שאלמלא</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הצדיקי</seg>
+                <seg type="source-markup" rend="color-0000FF">' </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">נכרים</seg>
+              </rdg>
+              <rdg wit="#w-N41" xml:id="u050-b7-w-N41" n="3835">
+                <seg type="source-markup" rend="color-0000FF">מתוך</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שיש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שאלמלא</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הצדיקים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">נכרים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-CT1" xml:id="u050-b7-w-CT1" n="3836"><seg type="source-markup" rend="color-0000FF">מתוך</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">שיש</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">רשעים</seg><seg type="editorial-alignment-tab">		</seg>דאלמלא<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">רשעים </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF"> &lt;אין</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">צדיקים</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">נכרים&gt;</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">כו' </seg></rdg>
+              <rdg wit="#w-V16" xml:id="u050-b7-w-V16" n="3837">
+                <seg type="source-markup" rend="color-0000FF">מתוך</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שיש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שאלמלא</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הצדיקים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ניכרים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-N47" xml:id="u050-b7-w-N47" n="3838">
+                <seg type="source-markup" rend="color-0000FF">מתוך</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שיש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שאלמלא</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">רשעים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">אין</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">הצדיקים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">נכרים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+              </rdg>
+              <rdg wit="#w-MU5" xml:id="u050-b7-w-MU5" n="3839">מגו<seg type="editorial-alignment-tab">			</seg>דאית<seg type="editorial-alignment-tab">		</seg>רשעין<seg type="editorial-alignment-tab">			</seg>דאלמלא<seg type="editorial-alignment-tab">			</seg>רשיעין<seg type="editorial-alignment-tab">		</seg>אין<seg type="editorial-alignment-tab">		</seg>---<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">צדיקי'</seg><seg type="editorial-alignment-tab">			</seg>אשתמודען<seg type="editorial-alignment-tab">	</seg>| </rdg>
+              <rdg wit="#w-Z2" xml:id="u050-b7-w-Z2" n="3840">מגו<seg type="editorial-alignment-tab">			</seg>דאית<seg type="editorial-alignment-tab">		</seg>רשיעין<seg type="editorial-alignment-tab">		</seg>דאלמלא<seg type="editorial-alignment-tab">			</seg>רשיעין<seg type="editorial-alignment-tab">		</seg>אין<seg type="editorial-alignment-tab">		</seg>---<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">צדיקים</seg><seg type="editorial-alignment-tab">			</seg>אשתמודען<seg type="editorial-alignment-tab">	</seg>|</rdg>
+              <rdg wit="#w-MS5" xml:id="u050-b7-w-MS5" n="3841">מגו<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-underline">אינון</seg><seg type="editorial-alignment-tab">		</seg>רשיעין<seg type="editorial-alignment-tab">		</seg>דאלמלא<seg type="editorial-alignment-tab">			</seg>רשיעי'<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-underline">לא</seg><seg type="editorial-alignment-tab">		</seg>---<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline">אשתמודעי</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline">צדיקי</seg> <seg type="editorial-alignment-tab">	</seg></rdg>
+            </app>
+          </p>
+          <milestone unit="section" n="[437;שע]"/>
+          <p n="8" xml:id="u050-b8">
+            <app type="alignment-block">
+              <rdg wit="#w-MR" xml:id="u050-b8-w-MR" n="3846">
+                <seg type="source-markup" rend="color-000000">ד</seg>
+                <seg type="source-markup" rend="color-000000">"</seg>
+                <seg type="source-markup" rend="color-000000">א</seg>
+                <seg type="source-markup" rend="color-000000"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-000000">הרועה</seg>
+                <note type="editorial" n="115">הרועה] כאן ולהלן, במסורה: הרֹעה.</note>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-bold color-000000">בשושנים</seg>
+                <seg type="source-markup" rend="color-000000"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-000000">[</seg>
+                <seg type="source-markup" rend="color-000000">שם</seg>
+                <seg type="source-markup" rend="color-000000">]</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">המנהיג</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">עולמו</seg>
+              </rdg>
+              <rdg wit="#w-MN" xml:id="u050-b8-w-MN" n="3847">ד"א <seg type="editorial-alignment-tab">			</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">המנהיג</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg></rdg>
+              <rdg wit="#w-CR" xml:id="u050-b8-w-CR" n="3848">ד"א<seg type="editorial-alignment-tab">				</seg>הרועה<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">המנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg></rdg>
+              <rdg wit="#w-N37" xml:id="u050-b8-w-N37" n="3849">ד"א <seg type="editorial-alignment-tab">			</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg> <seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">המנהיג </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg></rdg>
+              <rdg wit="#w-LY3" xml:id="u050-b8-w-LY3" n="3850">ד"א<seg type="editorial-alignment-tab">				</seg>הרועה<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">המנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-O3" xml:id="u050-b8-w-O3" n="3851">ד"א<seg type="editorial-alignment-tab">				</seg>הרועה<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושני'</seg><seg type="editorial-alignment-tab">		</seg>[שם]<seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">המנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-P5" xml:id="u050-b8-w-P5" n="3852">ד"א <seg type="editorial-alignment-tab">			</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg>בששנים<note type="editorial" n="116">בששנים] במסורה: בשושנים.</note> [שם]<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">המנהיג </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg></rdg>
+              <rdg wit="#w-O2" xml:id="u050-b8-w-O2" n="3853">ד"א <seg type="editorial-alignment-tab">			</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg>  <seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">המנהיג </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg></rdg>
+              <rdg wit="#w-O17" xml:id="u050-b8-w-O17" n="3854">ד"א <seg type="editorial-alignment-tab">			</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">המנהיג </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg></rdg>
+              <rdg wit="#w-CT2" xml:id="u050-b8-w-CT2" n="3855">ד"א <seg type="editorial-alignment-tab">			</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושני'</seg> <seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">המנהיג </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">עולם</seg></rdg>
+              <rdg wit="#w-N41" xml:id="u050-b8-w-N41" n="3856">ד"א<seg type="editorial-alignment-tab">				</seg>הרועה<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">המנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">עולם</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-CT1" xml:id="u050-b8-w-CT1" n="3857">ד"א<seg type="editorial-alignment-tab">				</seg>הרועה<seg type="editorial-alignment-tab">			</seg>----------<seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">המנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-V16" xml:id="u050-b8-w-V16" n="3858">ד"א<seg type="editorial-alignment-tab">				</seg>הרועה<seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">המנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-N47" xml:id="u050-b8-w-N47" n="3859">ד"א<seg type="editorial-alignment-tab">				</seg>הרועה<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">המנהיג</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">עולמו</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-MU5" xml:id="u050-b8-w-MU5" n="3860">דבר<seg type="editorial-alignment-tab">	</seg>אחר<seg type="editorial-alignment-tab">		</seg>הרועה<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">		</seg>דמדבר<seg type="editorial-alignment-tab">		</seg>עלמיה<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-Z2" xml:id="u050-b8-w-Z2" n="3861">ד"א<seg type="editorial-alignment-tab">				</seg>הרועה<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">		</seg>דמדבר<seg type="editorial-alignment-tab">		</seg>עלמיה<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-MS5" xml:id="u050-b8-w-MS5" n="3862">ד"א<seg type="editorial-alignment-tab">			</seg>|<seg type="editorial-alignment-tab">	</seg>הרועה<seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושני'</seg>'<seg type="editorial-alignment-tab">	</seg>[שם]<seg type="editorial-alignment-tab">		</seg>דמדבר<seg type="editorial-alignment-tab">		</seg>עלמיה<seg type="editorial-alignment-tab">	</seg></rdg>
+            </app>
+          </p>
+          <p n="9" xml:id="u050-b9">
+            <app type="alignment-block">
+              <rdg wit="#w-MR" xml:id="u050-b9-w-MR" n="3865">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בשש</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">והשביעית</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">לה</seg>
+                <seg type="source-markup" rend="color-0000FF">'</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+              </rdg>
+              <rdg wit="#w-MN" xml:id="u050-b9-w-MN" n="3866">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בשש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">והשביעית </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">| </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ליי</seg>
+                <seg type="source-markup" rend="color-0000FF">'</seg>
+              </rdg>
+              <rdg wit="#w-CR" xml:id="u050-b9-w-CR" n="3867">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בשש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">והשביעית</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ליי</seg>
+                <seg type="source-markup" rend="color-0000FF">' </seg>
+              </rdg>
+              <rdg wit="#w-N37" xml:id="u050-b9-w-N37" n="3868">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בשש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">והשביעית </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ל</seg>
+                <seg type="source-markup" rend="color-0000FF">יי</seg>
+                <seg type="source-markup" rend="color-0000FF">'</seg>
+              </rdg>
+              <rdg wit="#w-LY3" xml:id="u050-b9-w-LY3" n="3869">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בשש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">והשביעי</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ליוי</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-O3" xml:id="u050-b9-w-O3" n="3870">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בשש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">והשביעי</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ליי</seg>
+                <seg type="source-markup" rend="color-0000FF">' </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-P5" xml:id="u050-b9-w-P5" n="3871">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בש</seg>
+                <seg type="source-markup" rend="color-0000FF">"</seg>
+                <seg type="source-markup" rend="color-0000FF">ש</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">על</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שש</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">| </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">והשביעית</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ל</seg>
+                <seg type="source-markup" rend="color-0000FF">י</seg>
+                <seg type="source-markup" rend="color-0000FF">"</seg>
+                <seg type="source-markup" rend="color-0000FF">י</seg>
+              </rdg>
+              <rdg wit="#w-O2" xml:id="u050-b9-w-O2" n="3872">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בשש</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">והשביעית</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ליי</seg>
+                <seg type="source-markup" rend="color-0000FF">'</seg>
+              </rdg>
+              <rdg wit="#w-O17" xml:id="u050-b9-w-O17" n="3873">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בשש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">והשביעית</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ליי</seg>
+                <seg type="source-markup" rend="color-0000FF">'</seg>
+              </rdg>
+              <rdg wit="#w-CT2" xml:id="u050-b9-w-CT2" n="3874"><seg type="source-markup" rend="color-0000FF">---</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בשש</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">----</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">--------</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">שנים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">והשביעית</seg> <seg type="source-markup" rend="color-FF0000 possible-page-marker">/[19ב]</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">שבת </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">לה'</seg></rdg>
+              <rdg wit="#w-N41" xml:id="u050-b9-w-N41" n="3875">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בשש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">והשביעית</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">לה</seg>
+                <seg type="source-markup" rend="color-0000FF">' </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-CT1" xml:id="u050-b9-w-CT1" n="3876">
+                <seg type="source-markup" rend="color-0000FF">על</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">שש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">והשביעית</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">לה</seg>
+                <seg type="source-markup" rend="color-0000FF">' </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-V16" xml:id="u050-b9-w-V16" n="3877">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בשש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">והשביעי</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ליי</seg>
+                <seg type="source-markup" rend="color-0000FF">' </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-N47" xml:id="u050-b9-w-N47" n="3878">
+                <seg type="source-markup" rend="color-0000FF">---</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בשש</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">----</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שנים</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-underline color-0000FF">והשביעי</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">שבת</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ליי</seg>
+                <seg type="source-markup" rend="color-0000FF">' </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">|</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+              </rdg>
+              <rdg wit="#w-MU5" xml:id="u050-b9-w-MU5" n="3879">---<seg type="editorial-alignment-tab">		</seg>בשית<seg type="editorial-alignment-tab">		</seg>----<seg type="editorial-alignment-tab">		</seg>--------<seg type="editorial-alignment-tab">		</seg>שנין<seg type="editorial-alignment-tab">			</seg>ושביעאה<seg type="editorial-alignment-tab">				</seg>שבת<seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg>ליי' </rdg>
+              <rdg wit="#w-Z2" xml:id="u050-b9-w-Z2" n="3880">---<seg type="editorial-alignment-tab">		</seg>בשית<seg type="editorial-alignment-tab">		</seg>----<seg type="editorial-alignment-tab">		</seg>--------<seg type="editorial-alignment-tab">		</seg>שנין<seg type="editorial-alignment-tab">			</seg>ושביעאה<seg type="editorial-alignment-tab">				</seg>שבת<seg type="editorial-alignment-tab">		</seg>ליי'<seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-MS5" xml:id="u050-b9-w-MS5" n="3881">---<seg type="editorial-alignment-tab">		</seg>בשית<seg type="editorial-alignment-tab">		</seg>אלף<seg type="editorial-alignment-tab">		</seg>--------<seg type="editorial-alignment-tab">		</seg>שני'<seg type="editorial-alignment-tab">			</seg>ושביעאה<seg type="editorial-alignment-tab">				</seg>----<seg type="editorial-alignment-tab">			</seg>לה' </rdg>
+            </app>
+          </p>
+          <p n="10" xml:id="u050-b10">
+            <app type="alignment-block">
+              <rdg wit="#w-MR" xml:id="u050-b10-w-MR" n="3884">
+                <seg type="source-markup" rend="color-000000">ד</seg>
+                <seg type="source-markup" rend="color-000000">"</seg>
+                <seg type="source-markup" rend="color-000000">א</seg>
+                <seg type="source-markup" rend="color-000000"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="import-bold color-000000">בשושנים</seg>
+                <seg type="source-markup" rend="color-000000"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">באותם</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">ששונים</seg>
+                <seg type="source-markup" rend="color-0000FF"> </seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">בתורה</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="editorial-alignment-tab">	</seg>
+                <seg type="source-markup" rend="color-0000FF">--------------------------</seg>
+              </rdg>
+              <rdg wit="#w-MN" xml:id="u050-b10-w-MN" n="3885">ד"א <seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-bold"> </seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">באותם </seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">ששונים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתורה </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg></rdg>
+              <rdg wit="#w-CR" xml:id="u050-b10-w-CR" n="3886">ד"א<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">באותם </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">ששונים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתורה </seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg></rdg>
+              <rdg wit="#w-N37" xml:id="u050-b10-w-N37" n="3887">ד"א <seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg> <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">באותם </seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">ששונים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתורה</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg></rdg>
+              <rdg wit="#w-LY3" xml:id="u050-b10-w-LY3" n="3888">ד"א<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-underline color-0000FF">באותה</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתורה</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg></rdg>
+              <rdg wit="#w-O3" xml:id="u050-b10-w-O3" n="3889">ד"א<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="import-bold">בשושני'</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">באותם</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">ששונים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתורה</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-P5" xml:id="u050-b10-w-P5" n="3890">ד"א <seg type="editorial-alignment-tab">			</seg>בששונים <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">באותם </seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-underline color-0000FF">ששונין</seg><seg type="source-markup" rend="color-0000FF"> </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתורה </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg></rdg>
+              <rdg wit="#w-O2" xml:id="u050-b10-w-O2" n="3891">ד"א <seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg> <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">באותם </seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">ששונים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתורה  </seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-O17" xml:id="u050-b10-w-O17" n="3892">ד"א <seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg> <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">באו&lt;תם&gt;</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">ששונים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתורה</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-CT2" xml:id="u050-b10-w-CT2" n="3893">ד"א <seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-bold">בשושנים</seg> <seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">באותם </seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">ששונים </seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתורה</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-N41" xml:id="u050-b10-w-N41" n="3894">ד"א<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">באותם</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">ששונים</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">בתורה</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-CT1" xml:id="u050-b10-w-CT1" n="3895">&lt;ד"א<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="import-bold">בשושנים</seg> <seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">באותם</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">ששונים</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">בתורה&gt;</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg><seg type="editorial-alignment-tab">	</seg></rdg>
+              <rdg wit="#w-V16" xml:id="u050-b10-w-V16" n="3896">ד"א<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">באותם</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">ששונים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתורה</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">|</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">--------------------------</seg></rdg>
+              <rdg wit="#w-N47" xml:id="u050-b10-w-N47" n="3897">ד"א<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">באותם</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg><seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="color-0000FF">בתורה</seg><seg type="editorial-alignment-tab">			</seg><seg type="source-markup" rend="color-0000FF">שבכתב</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">ובתורה</seg><seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="color-0000FF">שבע"פ </seg></rdg>
+              <rdg wit="#w-MU5" xml:id="u050-b10-w-MU5" n="3898">דבר<seg type="editorial-alignment-tab">	</seg>אחר<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">		</seg>באינון<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg><seg type="editorial-alignment-tab">		</seg>דאוריתא <seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg>--------------------------</rdg>
+              <rdg wit="#w-Z2" xml:id="u050-b10-w-Z2" n="3899">ד"א <seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">		</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">		</seg>באינון<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="import-underline color-0000FF">שושנים</seg><seg type="editorial-alignment-tab">		</seg>דאוריתא<seg type="editorial-alignment-tab">	</seg>|<seg type="editorial-alignment-tab">	</seg>--------------------------</rdg>
+              <rdg wit="#w-MS5" xml:id="u050-b10-w-MS5" n="3900">ד"א<seg type="editorial-alignment-tab">				</seg><seg type="source-markup" rend="import-bold">בשושנים</seg><seg type="editorial-alignment-tab">		</seg>באנון<seg type="editorial-alignment-tab">			</seg>|<seg type="editorial-alignment-tab">	</seg><seg type="source-markup" rend="import-underline color-0000FF">שושני'</seg><seg type="editorial-alignment-tab">			</seg>דאוריתא <seg type="editorial-alignment-tab">		</seg>--------------------------</rdg>
+            </app>
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

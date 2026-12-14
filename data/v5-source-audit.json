@@ -1,0 +1,1517 @@
+{
+  "counts": {
+    "plainFallback": 5,
+    "rtlAliases": 26,
+    "rows": 59377,
+    "blocks": 3507,
+    "sections": 714,
+    "xmlMatched": 59370,
+    "colourMatched": 43209,
+    "notes": 1865
+  },
+  "files": [
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "footnotesText": 223,
+      "footnoteAnchors": 223,
+      "rows": 6507,
+      "xmlMatched": 6507,
+      "colourMatched": 4591,
+      "blocks": 391,
+      "sections": 181
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "footnotesText": 158,
+      "footnoteAnchors": 158,
+      "rows": 4146,
+      "xmlMatched": 4145,
+      "colourMatched": 3102,
+      "blocks": 235,
+      "sections": 40
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "footnotesText": 173,
+      "footnoteAnchors": 173,
+      "rows": 5066,
+      "xmlMatched": 5066,
+      "colourMatched": 3051,
+      "blocks": 427,
+      "sections": 32
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "footnotesText": 224,
+      "footnoteAnchors": 224,
+      "rows": 11472,
+      "xmlMatched": 11472,
+      "colourMatched": 7779,
+      "blocks": 513,
+      "sections": 85
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "footnotesText": 329,
+      "footnoteAnchors": 329,
+      "rows": 6898,
+      "xmlMatched": 6895,
+      "colourMatched": 5236,
+      "blocks": 459,
+      "sections": 134
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "footnotesText": 197,
+      "footnoteAnchors": 197,
+      "rows": 5475,
+      "xmlMatched": 5475,
+      "colourMatched": 4326,
+      "blocks": 350,
+      "sections": 60
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "footnotesText": 138,
+      "footnoteAnchors": 138,
+      "rows": 5166,
+      "xmlMatched": 5165,
+      "colourMatched": 4000,
+      "blocks": 277,
+      "sections": 42
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "footnotesText": 86,
+      "footnoteAnchors": 86,
+      "rows": 2874,
+      "xmlMatched": 2874,
+      "colourMatched": 2102,
+      "blocks": 154,
+      "sections": 21
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "footnotesText": 129,
+      "footnoteAnchors": 129,
+      "rows": 5006,
+      "xmlMatched": 5006,
+      "colourMatched": 4079,
+      "blocks": 308,
+      "sections": 49
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "footnotesText": 208,
+      "footnoteAnchors": 208,
+      "rows": 6767,
+      "xmlMatched": 6765,
+      "colourMatched": 4943,
+      "blocks": 393,
+      "sections": 70
+    }
+  ],
+  "aliases": {
+    "41N": "N41",
+    "5V": "V5",
+    "5P": "P5",
+    "3O": "O3",
+    "1T": "T1",
+    "2Z": "Z2",
+    "5MS": "MS5",
+    "1R": "R1",
+    "1CT": "CT1",
+    "2CT": "CT2",
+    "6N": "N6",
+    "17O": "O17",
+    "2O": "O2",
+    "5MU": "MU5",
+    "37N": "N37",
+    "38N": "N38",
+    "45N": "N45",
+    "13N": "N13",
+    "56N": "N56",
+    "2P": "P2",
+    "3LY": "LY3",
+    "16V": "V16",
+    "2R": "R2",
+    "47N": "N47",
+    "9MU": "MU9",
+    "3R": "R3"
+  },
+  "anomalies": [
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 6,
+      "unit": 1,
+      "text": "§1–5\t; זוהר הרקיע",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 10,
+      "unit": 1,
+      "text": "עדי הנוסח של יחידה זו:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 530,
+      "unit": 2,
+      "text": "§6–16; נבואת יחזקאל",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 536,
+      "unit": 2,
+      "text": "עדי הנוסח של יחידה זו, יחידה ב, מציגים מגוון רב של גרסאות וגרסאות-משנה. במהדורה הביקורתית הנדפסת הצגתי שלוש גרסאות עיקריות, אך כאן חילקתי גם אותן לחמש גרסאות-משנה. יש לשים לב שגם בתוך כל אחת מחמשת גרסאות-המשנה הללו יש הבדלי נוסח לא מעטים.",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 555,
+      "unit": 2,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 1037,
+      "unit": 2,
+      "text": "כאן מצטרפות גרסאות א, ב",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 3171,
+      "unit": 2,
+      "text": "המשך [15;נט][89]",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 3336,
+      "unit": 2,
+      "text": "המשך [15;נט][97]",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 3620,
+      "unit": 3,
+      "text": "§17–21; הר סיני",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 3624,
+      "unit": 3,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 4684,
+      "unit": 4,
+      "text": "§22–23; סוד ייחוד האמונה",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 4690,
+      "unit": 4,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 5044,
+      "unit": 5,
+      "text": "§24–38; המנהיגים מגינים על עמם",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 5048,
+      "unit": 5,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 1-5---7.12.2023  for Digital Humanities.doc",
+      "line": 7625,
+      "unit": 5,
+      "text": "-----------------------",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 6,
+      "unit": 6,
+      "text": "§40–45; החיה ישראל (זוהר)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 10,
+      "unit": 6,
+      "text": "עדי הנוסח של היחידה העומדת לפנינו, יחידה ו, מלמדים על מופעיה בשלוש גרסאות. על פי דרכנו במהדורה הסינופטית אביא תחילה דווקא את גרסה ג (השייכת לגוף הזוהר) וזאת משום שהיא מודפסת בדפוסי הזוהר הנפוצים לפני האחרות.",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 13,
+      "unit": 6,
+      "text": "עדי הנוסח של גרסה ג:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 553,
+      "unit": 2,
+      "text": "§6–16; נבואת יחזקאל",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 565,
+      "unit": 2,
+      "text": "§6–16; נבואת יחזקאל",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 570,
+      "unit": 7,
+      "text": "§46; עבודת הכרם (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 585,
+      "unit": 7,
+      "text": "עדי הנוסח של יחידה זו:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 850,
+      "unit": 29,
+      "text": "§264–272; גלגלי המרכבה (מתניתין)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 865,
+      "unit": 29,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 1982,
+      "unit": 6,
+      "text": "§40–45; החיה ישראל (מדה\"נ)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 1997,
+      "unit": 6,
+      "text": "עדי הנוסח של גרסאות א, ב הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 2364,
+      "unit": 8,
+      "text": "§47–51; השכינה מלווה את יעקב (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 2379,
+      "unit": 8,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 3202,
+      "unit": 9,
+      "text": "§52–54; מיטתו שלשלמה (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 3217,
+      "unit": 9,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 3570,
+      "unit": 10,
+      "text": "§55–63; אִתי מלבנון כלה (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 3585,
+      "unit": 10,
+      "text": "עדי הנוסח של יחידה זו:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 6-10, 29b--7.12.2023  for Digital Humanitiesc.doc",
+      "line": 5016,
+      "unit": 10,
+      "text": "-----------------------",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 6,
+      "unit": 11,
+      "text": "§64–66; שבעים השרים (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 16,
+      "unit": 11,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 468,
+      "unit": 12,
+      "text": "§67–74; שילוח השור והחמור",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 472,
+      "unit": 12,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 1728,
+      "unit": 13,
+      "text": "§75–79; מלך חדש",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 1732,
+      "unit": 13,
+      "text": "עדי הנוסח של היחידה העומדת לפנינו, יחידה יג, מלמדים על מופעיה בשתי גרסאות. ההבדל היחידי בין הגרסאות הוא בכך שגרסה ב מייחסת את הכתוב לספרו של רב המנונא סבא (סעיף 75). שני כתבי יד בלבד פותחים בעניין זה ומהם התגלגל הנוסח אל דפוס מנטובה והדפוסים הנמשכים אחריו. חשיבות בעניין תלויה בשאלה אם רב המנונא סבא היה דמות היסטורית אם לאו, וזאת משום שיש אולי רמז בדבריו לקיומם של המַמְלוּכים.",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 1734,
+      "unit": 13,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 2784,
+      "unit": 14,
+      "text": "§80–92; בעל הכנף והילדים (מדה\"נ)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 2788,
+      "unit": 14,
+      "text": "עדי הנוסח של היחידה העומדת לפנינו, יחידה יג, מלמדים על מופעיה בשלוש גרסאות;",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 2798,
+      "unit": 14,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 5271,
+      "unit": 15,
+      "text": "§93–95; מחדש הגזרות",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 5275,
+      "unit": 15,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 11-15----7.12.2023  for Digital Humanities.doc",
+      "line": 5772,
+      "unit": 15,
+      "text": "-----------------------",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "line": 6,
+      "unit": 16,
+      "text": "§96–105; המטרוניתא בגלות",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "line": 12,
+      "unit": 16,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "line": 1800,
+      "unit": 17,
+      "text": "§106–117\t; פקידת האיילה",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "line": 1804,
+      "unit": 17,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "line": 3582,
+      "unit": 18,
+      "text": "§118–148\t; קן הצפור",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "line": 3586,
+      "unit": 18,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "line": 8497,
+      "unit": 19,
+      "text": "§148–174; שלהבת בכנרת",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "line": 8501,
+      "unit": 19,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "line": 12644,
+      "unit": 20,
+      "text": "§175–176\t; פירוד וייחוד",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "line": 12648,
+      "unit": 20,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 16-20-7.12.2023  for Digital Humanities.doc",
+      "line": 12846,
+      "unit": 20,
+      "text": "-----------------------",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 6,
+      "unit": 21,
+      "text": "§177–197; מותם של צדיקים",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 10,
+      "unit": 21,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 1962,
+      "unit": 22,
+      "text": "§198–202; ערוגת הבושם",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 1966,
+      "unit": 22,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 2701,
+      "unit": 23,
+      "text": "§203–216; חיי משה – א",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 2705,
+      "unit": 23,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 4152,
+      "unit": 331,
+      "text": "עדי הנוסח של יחידה ז הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 4815,
+      "unit": 23,
+      "text": "§217–228; חיי משה–א",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 4819,
+      "unit": 23,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 6584,
+      "unit": 24,
+      "text": "§229−234; רודפי אמת וצדק (מתניתין)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 6605,
+      "unit": 24,
+      "text": "עדי הנוסח של גרסה ב הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 7807,
+      "unit": 25,
+      "text": "§235–236; חיי משה–ב",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 7811,
+      "unit": 25,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 21-25--7.12.2023  for Digital Humanities.doc",
+      "line": 8195,
+      "unit": 25,
+      "text": "-----------------------",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 6,
+      "unit": 26,
+      "text": "§237–255\t; יועזר במערה",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 10,
+      "unit": 26,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 1114,
+      "unit": 26,
+      "text": "16       \tובגין \tכך  \t| \tמארב\"ע \tרוחות \tבואי \tהרוח \t[יח' לז ט]",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 1829,
+      "unit": 27,
+      "text": "§256\t; חיי משה–ג",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 1833,
+      "unit": 27,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 1975,
+      "unit": 28,
+      "text": "§257; שחורה אני ונאוה (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 1991,
+      "unit": 28,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2252,
+      "unit": 29,
+      "text": "§258–278; חניכתו של ר' חייא – הגרסה הקדומה (מדה\"נ ומתניתין)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2264,
+      "unit": 29,
+      "text": "עדי הנוסח של שלוש יחידות-המשנה הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2277,
+      "unit": 29,
+      "text": "§258–263; יחידת-המשנֶה הראשונה (=ח\"א)*",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2307,
+      "unit": 29,
+      "text": "§264–272; יחידת-המשנֶה השנייה (=ח\"ב)**",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2319,
+      "unit": 29,
+      "text": "§273–278; יחידת-המשנֶה השלישית(=ח\"ג) *",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2325,
+      "unit": 29,
+      "text": "עדי הנוסח של יחידה משנה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2446,
+      "unit": 30,
+      "text": "§279–297; חניכתו של ר' חייא – הגרסה המאוחרת[79]",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2452,
+      "unit": 30,
+      "text": "§280–281; יחידת-משנֶה – 'ברח דוד' (מדרש הנעלם)**",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2454,
+      "unit": 30,
+      "text": "§292–295; יחידת-משנֶה – 'השכינה ועלמותיה' (מדרש הנעלם)[80]",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2472,
+      "unit": 30,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2474,
+      "unit": 30,
+      "text": "וטיקן 206, V5, עמ' 5ב",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2475,
+      "unit": 30,
+      "text": "פריס 779, 2P, עמ' 120ב–121א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2478,
+      "unit": 30,
+      "text": "II עדי הנוסח של מכלול היחידה (כלומר, מכלול הסיפור) הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 2637,
+      "unit": 30,
+      "text": "כאן מתחילה יחידת-המשנֶה – 'ברח דוד'[89]",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 3012,
+      "unit": 30,
+      "text": "עד כאן – יחידת-המשנֶה – 'ברח דוד'[103]",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 4719,
+      "unit": 30,
+      "text": "כאן מתחילה יחידת-המשנֶה – 'השכינה ועלמותיה'[143]",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 5932,
+      "unit": 30,
+      "text": "עד כאן יחידת-המשנֶה – 'השכינה ועלמותיה'[183]",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 26-30--7.12.2023  for Digital Humanities.doc",
+      "line": 6578,
+      "unit": 30,
+      "text": "-----------------------",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 6,
+      "unit": 31,
+      "text": "§298–303; כשהעולם צריך לגשם (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 20,
+      "unit": 31,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 1212,
+      "unit": 32,
+      "text": "§304–323; בין גינת אגוז לשבטים (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 1227,
+      "unit": 32,
+      "text": "עדי הנוסח של מכלול היחידה הם:[27]",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 1254,
+      "unit": 32,
+      "text": "§304–308; חלק ראשון: אל גינת האגוז*",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 1259,
+      "unit": 32,
+      "text": "עדי הנוסח של החלק הראשון הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 2046,
+      "unit": 32,
+      "text": "§309–313; חלק שני: גם את זה לעומת זה*",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 2051,
+      "unit": 32,
+      "text": "עדי הנוסח של החלק השני הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 2707,
+      "unit": 32,
+      "text": "§314–320; חלק שלישי: דיוקנאות השבטים**",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 2713,
+      "unit": 32,
+      "text": "עדי הנוסח של החלק השלישי ביחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 3811,
+      "unit": 32,
+      "text": "§321–323; חלק רביעי: נשמות השבטים*",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 3815,
+      "unit": 32,
+      "text": "עדי הנוסח של החלק הרביעי של היחידה הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 4309,
+      "unit": 33,
+      "text": "§324–328; המת המתאבל (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 4313,
+      "unit": 33,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 5002,
+      "unit": 34,
+      "text": "§329; שני נדרים (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 5006,
+      "unit": 34,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 5245,
+      "unit": 35,
+      "text": "§330–337; הקב\"ה והשרים (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 5256,
+      "unit": 35,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 31-35 ---7.12.2023  for Digital Humanities.doc",
+      "line": 6272,
+      "unit": 35,
+      "text": "-----------------------",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 6,
+      "unit": 36,
+      "text": "§338–344; גלות וגאולה (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 13,
+      "unit": 36,
+      "text": "עדי הנוסח של החלקים השני והרביעי מציגים גרסה אחת בלבד, ארמית; חלקים אלו נמנים עם רובדי הבינים.",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 21,
+      "unit": 36,
+      "text": "עדי הנוסח של מכלול היחידה הם:[1]",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 57,
+      "unit": 36,
+      "text": "עדי הנוסח של החלק הראשון הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 357,
+      "unit": 36,
+      "text": "חלק שני: §339; הגזרה (מדרש הנעלם)*",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 359,
+      "unit": 36,
+      "text": "(זוהר, ח\"ב, יז ע\"א; §רצ במהדורת הסולם)",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 362,
+      "unit": 36,
+      "text": "עדי הנוסח של החלק השני הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 599,
+      "unit": 36,
+      "text": "חלק שלישי: §340–343; עד שיפוח היום (מדרש הנעלם)**",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 601,
+      "unit": 36,
+      "text": "(זוהר, ח\"ב, יז ע\"א; §רצא–רצג במהדורת הסולם)",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 603,
+      "unit": 36,
+      "text": "החלק השלישי של היחידה העומדת לפנינו, יחידה לו, נמנה עם קבוצת הפסקאות הדו-לשוניות",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 604,
+      "unit": 36,
+      "text": "('מדרשו של ר' יצחק', חלק ממדרש הנעלם).",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 606,
+      "unit": 36,
+      "text": "קבוצה זו מתאפיינת בכך שאפשר למצוא בה גרסאות שהן עבריות יותר, ואחרות שהן ארמיות יותר. עם זאת, לעתים הגבולות בין הגרסאות אינם חדים.",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 607,
+      "unit": 36,
+      "text": "בגרסה א של קבוצת הפסקאות הדו-לשוניות בולטות המלים העבריות ולעתים היא כמעט כולה עברית.",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 608,
+      "unit": 36,
+      "text": "גרסה ב של קבוצת פסקאות זו היא בעיקרה ארמית. גרסה ב נחלקת לעתים קרובות לשתים או שלוש קבוצות–משנה, אשר כל אחת מהן תרגמה את המקור העברי באופן בלתי תלוי בחברתה. ההבדלים ניכרים הן בשאלה כמה מן הטקסט תורגם והן בשאלה כיצד תורגם. יש להדגיש כי בקבוצת–המשנה ב3 (הכוללת את דפוס קרמונה בלבד) ניכרת המידה הפחותה ביותר של תרגום לארמית, ולעתים קרובות היא זהה לגרסה א.",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 609,
+      "unit": 36,
+      "text": "בחלקה השלישי של היחידה העומדת לפינו גרסה ב3 אכן זהה לגרסה א.",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 611,
+      "unit": 36,
+      "text": "אלו הם עדי הנוסח של החלק השלישי:",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 613,
+      "unit": 36,
+      "text": "1. גרסה ב2:  דפוס מרגליות, Mr, ח\"ב, יז ע\"א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 614,
+      "unit": 36,
+      "text": "2. גרסה ב2:  דפוס מנטובה, Mn, ח\"ב, יז ע\"א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 615,
+      "unit": 36,
+      "text": "3. גרסה ב3:  דפוס קרמונה, Cr, ח\"ב, טור כח",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 616,
+      "unit": 36,
+      "text": "4. גרסה   א:  וטיקן, ניאופיטי 23, 16V, עמ' 74ב",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 617,
+      "unit": 36,
+      "text": "5. גרסה   א:  וטיקן 206, V5, עמ' 4ב– 5א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 618,
+      "unit": 36,
+      "text": "6. גרסה   א:  פריס 779, 2P, עמ' 119א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 619,
+      "unit": 36,
+      "text": "7. גרסה   א:  ליון 12, Ly3, עמ' 12א–12ב",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 620,
+      "unit": 36,
+      "text": "8. גרסה   א:  ניו יורק, ביה\"ל 1930, 41N, עמ' 18ב–19א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 621,
+      "unit": 36,
+      "text": "9. גרסה   א:  אוקספורד, בודלי 1884, 3O, עמ' 188ב",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 622,
+      "unit": 36,
+      "text": "10. גרסה   א:  פריס 782, P51, עמ' 307א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 623,
+      "unit": 36,
+      "text": "11. גרסה   א:  פריס 782, 5P2, עמ' 130א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 624,
+      "unit": 36,
+      "text": "12. גרסה   א:  אוקספורד, בודלי 1564, 2O, עמ' 208א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 625,
+      "unit": 36,
+      "text": "13. גרסה   א:  אוקספורד, בודלי 2514, O17, עמ' 9א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 626,
+      "unit": 36,
+      "text": "14. גרסה   א:  קיימברידג', טריניטי קולג' 44 18, Ct2, עמ' 15ב",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 627,
+      "unit": 36,
+      "text": "15. גרסה   א:  ניו יורק, ביה\"ל 2076, N47, עמ' 6א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 628,
+      "unit": 36,
+      "text": "16. גרסה   א:  קיימברידג', טריניטי קולג' 140 12, Ct1 , עמ' 169א–ב",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 629,
+      "unit": 36,
+      "text": "17. גרסה   א:  ניו יורק, ביה\"ל 5537, N56, עמ' 6א–ב",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 630,
+      "unit": 36,
+      "text": "18. גרסה ב1:  מינכן 20, Mu5, עמ' 215א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 631,
+      "unit": 36,
+      "text": "19. גרסה ב1:  ציריך, היידלברג 83, Z2, עמ' 12א–ב",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 632,
+      "unit": 36,
+      "text": "20. גרסה ב1:  מוסקבה, גינצבורג 293, Ms5, עמ' 9א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 1259,
+      "unit": 36,
+      "text": "חלק רביעי: §344; גאולה ותשובה (מדרש הנעלם)*",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 1261,
+      "unit": 36,
+      "text": "(זוהר, ח\"ב, יז ע\"א; §רצד במהדורת הסולם)",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 1263,
+      "unit": 36,
+      "text": "עדי הנוסח של החלק הרביעי הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 1423,
+      "unit": 37,
+      "text": "§345–348; מחשבות בלב (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 1435,
+      "unit": 37,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 2307,
+      "unit": 38,
+      "text": "§349–352; בלק (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 2313,
+      "unit": 38,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 2857,
+      "unit": 39,
+      "text": "§353–356; הנחש ועץ החיים (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 2861,
+      "unit": 39,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 3410,
+      "unit": 40,
+      "text": "§357; העצה (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 3421,
+      "unit": 40,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 36-40--7.12.2023  for Digital Humanities.doc",
+      "line": 3543,
+      "unit": 40,
+      "text": "-----------------------",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 6,
+      "unit": 41,
+      "text": "§358–360; רוגזה של ארץ (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 10,
+      "unit": 41,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 327,
+      "unit": 42,
+      "text": "§361–365; הבכי (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 333,
+      "unit": 42,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 847,
+      "unit": 43,
+      "text": "§366–376; גזרות ושפטים (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 864,
+      "unit": 43,
+      "text": "עדי הנוסח של מכלול היחידה הם: [16]",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 887,
+      "unit": 43,
+      "text": "§366–370; חלק ראשון: שבע גזרות**",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 891,
+      "unit": 43,
+      "text": "עדי הנוסח של החלק הראשון הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 1533,
+      "unit": 43,
+      "text": "§371–376; חלק שני: שפטים באלוהיהם (מדרש הנעלם)**",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 1537,
+      "unit": 43,
+      "text": "עדי הנוסח של החלק השני הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 2390,
+      "unit": 44,
+      "text": "§377–392; בריאה ושירה (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 2402,
+      "unit": 44,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 4450,
+      "unit": 45,
+      "text": "§393–401; ימים רבים (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 4464,
+      "unit": 45,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 5616,
+      "unit": 46,
+      "text": "§402–405; ביום ההוא",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 5626,
+      "unit": 46,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 41-46--7.12.2023  for Digital Humanities.doc",
+      "line": 5997,
+      "unit": 46,
+      "text": "-----------------------",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 6,
+      "unit": 47,
+      "text": "§406–407; אנחה שוועה וזעקה (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 19,
+      "unit": 47,
+      "text": "עדי הנוסח של חלק זה של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 227,
+      "unit": 14,
+      "text": "§80; בעל הכנף והילדים (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 237,
+      "unit": 14,
+      "text": "עדי הנוסח של חלק זה של היחידה הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 370,
+      "unit": 47,
+      "text": "§408–414; אנחה שוועה וזעקה (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 383,
+      "unit": 47,
+      "text": "עדי הנוסח של חלק זה של היחידה הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 1098,
+      "unit": 48,
+      "text": "§415–420; הרועה בשושנים –א (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 1108,
+      "unit": 48,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 1817,
+      "unit": 49,
+      "text": "§421–434; הוורד וריחו (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 1955,
+      "unit": 49,
+      "text": "כאן מצטרפת גרסה א",
+      "type": "non-row within source text"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 3677,
+      "unit": 50,
+      "text": "§436–437; הרועה בשושנים–ב (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 3688,
+      "unit": 50,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 3905,
+      "unit": 51,
+      "text": "§438–460; משה במדבר (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 3916,
+      "unit": 51,
+      "text": "עדי הנוסח של יחידה זו הם:",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 6724,
+      "unit": 52,
+      "text": "§461–470; משה ובלעם (מדרש הנעלם)",
+      "type": "editorial heading"
+    },
+    {
+      "file": "SYNOPTIC 47-52 + 14 VERSION B---7.12.2023  for Digital Humanities.doc",
+      "line": 8005,
+      "unit": 52,
+      "text": "-----------------------",
+      "type": "non-row within source text"
+    }
+  ],
+  "method": "Original binary Word, antiword plain and DocBook, literal labels, repeat/blank/section boundaries, exact whole-row colour transfer only."
+}

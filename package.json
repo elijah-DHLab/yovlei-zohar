@@ -1,0 +1,19 @@
+{
+  "name": "yovlei-zohar-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Digital synoptic platform scaffold for Zohar Shemot (Yovlei Zohar edition).",
+  "scripts": {
+    "import:docx": "node scripts/import-docx.js",
+    "export:split": "node scripts/export-split.js --input data/shemot.synoptic.json --output data",
+    "start": "node scripts/serve.js"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.1",
+    "jszip": "^3.10.1",
+    "minimist": "^1.2.8"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

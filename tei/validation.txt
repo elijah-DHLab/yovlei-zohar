@@ -1,0 +1,1 @@
+53 XML files parsed; unique xml:id, witness pointers, block and reading counts verified. {'blocks': 3507, 'readings': 59377, 'gaps': 3382}. No official Relax NG validation performed in this environment.

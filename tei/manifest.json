@@ -1,0 +1,373 @@
+[
+  {
+    "unit": "א",
+    "title": "זוהר הרקיע",
+    "file": "u001.xml",
+    "blocks": 32,
+    "witnesses": 16
+  },
+  {
+    "unit": "ב",
+    "title": "נבואת יחזקאל",
+    "file": "u002.xml",
+    "blocks": 177,
+    "witnesses": 23
+  },
+  {
+    "unit": "ג",
+    "title": "הר סיני",
+    "file": "u003.xml",
+    "blocks": 48,
+    "witnesses": 20
+  },
+  {
+    "unit": "ד",
+    "title": "סוד ייחוד האמונה",
+    "file": "u004.xml",
+    "blocks": 18,
+    "witnesses": 16
+  },
+  {
+    "unit": "ה",
+    "title": "המנהיגים מגינים על עמם",
+    "file": "u005.xml",
+    "blocks": 116,
+    "witnesses": 21
+  },
+  {
+    "unit": "ו",
+    "title": "החיה ישראל (זוהר)",
+    "file": "u006.xml",
+    "blocks": 45,
+    "witnesses": 24
+  },
+  {
+    "unit": "ז",
+    "title": "עבודת הכרם(מדרש הנעלם)",
+    "file": "u007.xml",
+    "blocks": 12,
+    "witnesses": 17
+  },
+  {
+    "unit": "ח",
+    "title": "השכינה מלווה את יעקב (מדרש הנעלם)",
+    "file": "u008.xml",
+    "blocks": 44,
+    "witnesses": 17
+  },
+  {
+    "unit": "ט",
+    "title": "מיטתו שלשלמה (מדרש הנעלם)",
+    "file": "u009.xml",
+    "blocks": 16,
+    "witnesses": 18
+  },
+  {
+    "unit": "י",
+    "title": "אִתי מלבנון כלה (מדרש הנעלם)",
+    "file": "u010.xml",
+    "blocks": 63,
+    "witnesses": 21
+  },
+  {
+    "unit": "יא",
+    "title": "שבעים השרים (מדרש הנעלם)",
+    "file": "u011.xml",
+    "blocks": 20,
+    "witnesses": 19
+  },
+  {
+    "unit": "יב",
+    "title": "שילוחהשור והחמור",
+    "file": "u012.xml",
+    "blocks": 60,
+    "witnesses": 19
+  },
+  {
+    "unit": "יג",
+    "title": "מלך חדש",
+    "file": "u013.xml",
+    "blocks": 46,
+    "witnesses": 20
+  },
+  {
+    "unit": "יד",
+    "title": "בעל הכנף והילדים(מדרש הנעלם)",
+    "file": "u014.xml",
+    "blocks": 286,
+    "witnesses": 26
+  },
+  {
+    "unit": "טו",
+    "title": "מחדש הגזרות",
+    "file": "u015.xml",
+    "blocks": 21,
+    "witnesses": 21
+  },
+  {
+    "unit": "טז",
+    "title": "המטרוניתא בגלות",
+    "file": "u016.xml",
+    "blocks": 64,
+    "witnesses": 25
+  },
+  {
+    "unit": "יז",
+    "title": "פקידת האיילה",
+    "file": "u017.xml",
+    "blocks": 69,
+    "witnesses": 23
+  },
+  {
+    "unit": "יח",
+    "title": "קן הצפור",
+    "file": "u018.xml",
+    "blocks": 198,
+    "witnesses": 23
+  },
+  {
+    "unit": "יט",
+    "title": "שלהבת בכנרת",
+    "file": "u019.xml",
+    "blocks": 170,
+    "witnesses": 22
+  },
+  {
+    "unit": "כ",
+    "title": "פירוד וייחוד",
+    "file": "u020.xml",
+    "blocks": 12,
+    "witnesses": 13
+  },
+  {
+    "unit": "כא",
+    "title": "מותם של צדיקים",
+    "file": "u021.xml",
+    "blocks": 126,
+    "witnesses": 13
+  },
+  {
+    "unit": "כב",
+    "title": "ערוגת הבושם",
+    "file": "u022.xml",
+    "blocks": 34,
+    "witnesses": 20
+  },
+  {
+    "unit": "כג",
+    "title": "חיי משה– א",
+    "file": "u023.xml",
+    "blocks": 149,
+    "witnesses": 25
+  },
+  {
+    "unit": "כד",
+    "title": "יחידה כד**",
+    "file": "u024.xml",
+    "blocks": 66,
+    "witnesses": 27
+  },
+  {
+    "unit": "כה",
+    "title": "חיי משה–ב",
+    "file": "u025.xml",
+    "blocks": 17,
+    "witnesses": 19
+  },
+  {
+    "unit": "כו",
+    "title": "יועזר במערה",
+    "file": "u026.xml",
+    "blocks": 119,
+    "witnesses": 14
+  },
+  {
+    "unit": "כז",
+    "title": "יחידה כז*",
+    "file": "u027.xml",
+    "blocks": 10,
+    "witnesses": 10
+  },
+  {
+    "unit": "כח",
+    "title": "יחידה כח**",
+    "file": "u028.xml",
+    "blocks": 10,
+    "witnesses": 21
+  },
+  {
+    "unit": "כט",
+    "title": "יחידת-המשנֶה השלישית(=ח\"ג) *",
+    "file": "u029.xml",
+    "blocks": 88,
+    "witnesses": 18
+  },
+  {
+    "unit": "ל",
+    "title": "יחידת-משנֶה – 'השכינה ועלמותיה' (מדרש הנעלם)[fn:80]",
+    "file": "u030.xml",
+    "blocks": 178,
+    "witnesses": 29
+  },
+  {
+    "unit": "לא",
+    "title": "יחידה לא***",
+    "file": "u031.xml",
+    "blocks": 56,
+    "witnesses": 23
+  },
+  {
+    "unit": "לב",
+    "title": "חלק רביעי: נשמות השבטים*",
+    "file": "u032.xml",
+    "blocks": 135,
+    "witnesses": 20
+  },
+  {
+    "unit": "לג",
+    "title": "המת המתאבל (מדרש הנעלם)",
+    "file": "u033.xml",
+    "blocks": 31,
+    "witnesses": 19
+  },
+  {
+    "unit": "לד",
+    "title": "שני נדרים(מדרש הנעלם)",
+    "file": "u034.xml",
+    "blocks": 10,
+    "witnesses": 19
+  },
+  {
+    "unit": "לה",
+    "title": "הקב\"ה והשרים (מדרש הנעלם)",
+    "file": "u035.xml",
+    "blocks": 45,
+    "witnesses": 21
+  },
+  {
+    "unit": "לו",
+    "title": "גלות וגאולה(מדרש הנעלם)",
+    "file": "u036.xml",
+    "blocks": 57,
+    "witnesses": 20
+  },
+  {
+    "unit": "לז",
+    "title": "מחשבות בלב(מדרש הנעלם)",
+    "file": "u037.xml",
+    "blocks": 38,
+    "witnesses": 22
+  },
+  {
+    "unit": "לח",
+    "title": "בלק(מדרש הנעלם)",
+    "file": "u038.xml",
+    "blocks": 27,
+    "witnesses": 17
+  },
+  {
+    "unit": "לט",
+    "title": "הנחש ועץ החיים(מדרש הנעלם)",
+    "file": "u039.xml",
+    "blocks": 27,
+    "witnesses": 17
+  },
+  {
+    "unit": "מ",
+    "title": "העצה(מדרש הנעלם)",
+    "file": "u040.xml",
+    "blocks": 5,
+    "witnesses": 17
+  },
+  {
+    "unit": "מא",
+    "title": "רוגזה של ארץ(מדרש הנעלם)",
+    "file": "u041.xml",
+    "blocks": 15,
+    "witnesses": 17
+  },
+  {
+    "unit": "מב",
+    "title": "הבכי(מדרש הנעלם)",
+    "file": "u042.xml",
+    "blocks": 30,
+    "witnesses": 14
+  },
+  {
+    "unit": "מג",
+    "title": "חלק שני: שפטים באלוהיהם (מדרש הנעלם)**",
+    "file": "u043.xml",
+    "blocks": 76,
+    "witnesses": 17
+  },
+  {
+    "unit": "מד",
+    "title": "בריאה ושירה(מדרש הנעלם)",
+    "file": "u044.xml",
+    "blocks": 108,
+    "witnesses": 17
+  },
+  {
+    "unit": "מה",
+    "title": "ימים רבים (מדרש הנעלם)",
+    "file": "u045.xml",
+    "blocks": 61,
+    "witnesses": 17
+  },
+  {
+    "unit": "מו",
+    "title": "ביום ההוא",
+    "file": "u046.xml",
+    "blocks": 18,
+    "witnesses": 17
+  },
+  {
+    "unit": "מז",
+    "title": "אנחה שוועה וזעקה(מדרש הנעלם)",
+    "file": "u047.xml",
+    "blocks": 47,
+    "witnesses": 19
+  },
+  {
+    "unit": "מח",
+    "title": "הרועה בשושנים –א(מדרש הנעלם)",
+    "file": "u048.xml",
+    "blocks": 37,
+    "witnesses": 17
+  },
+  {
+    "unit": "מט",
+    "title": "הוורד וריחו (מדרש הנעלם)",
+    "file": "u049.xml",
+    "blocks": 85,
+    "witnesses": 19
+  },
+  {
+    "unit": "נ",
+    "title": "הרועה בשושנים–ב(מדרש הנעלם)",
+    "file": "u050.xml",
+    "blocks": 10,
+    "witnesses": 17
+  },
+  {
+    "unit": "נא",
+    "title": "משה במדבר(מדרש הנעלם)",
+    "file": "u051.xml",
+    "blocks": 147,
+    "witnesses": 20
+  },
+  {
+    "unit": "נב",
+    "title": "משה ובלעם(מדרש הנעלם)",
+    "file": "u052.xml",
+    "blocks": 61,
+    "witnesses": 20
+  },
+  {
+    "unit": "שלא",
+    "title": "נכללה במהדורה הביקורתית",
+    "file": "u053.xml",
+    "blocks": 67,
+    "witnesses": 8
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://yovlei-zohar.local/synoptic.schema.json",
+  "title": "Yovlei Zohar Synoptic Dataset",
+  "type": "object",
+  "required": ["edition", "units"],
+  "properties": {
+    "edition": {
+      "type": "object",
+      "required": ["title", "parasha", "mode"],
+      "properties": {
+        "title": { "type": "string" },
+        "parasha": { "type": "string" },
+        "mode": { "enum": ["synoptic-online", "critical-print"] },
+        "baseOrder": { "type": "string" },
+        "bibliographicSections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id"],
+            "properties": {
+              "id": { "type": "string" },
+              "paragraphRange": {
+                "type": "object",
+                "required": ["start", "end"],
+                "properties": {
+                  "start": { "type": "integer", "minimum": 1 },
+                  "end": { "type": "integer", "minimum": 1 }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "witnesses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["siglum", "kind"],
+        "properties": {
+          "siglum": { "type": "string" },
+          "kind": { "enum": ["manuscript", "print", "edition"] },
+          "city": { "type": "string" },
+          "shelfmark": { "type": "string" },
+          "family": { "type": "string" }
+        }
+      }
+    },
+    "units": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "paragraphs"],
+        "properties": {
+          "id": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string" },
+          "titleMarkers": {
+            "type": "object",
+            "properties": {
+              "asterisks": { "type": "integer", "minimum": 0 },
+              "flowers": { "type": "integer", "minimum": 0 }
+            }
+          },
+          "paragraphs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["globalNumber", "rows"],
+              "properties": {
+                "globalNumber": { "type": "integer", "minimum": 1 },
+                "rows": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["witness", "tokens"],
+                    "properties": {
+                      "witness": { "type": "string" },
+                      "language": { "enum": ["hebrew", "aramaic", "mixed", "unknown"] },
+                      "tokens": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "required": ["text"],
+                          "properties": {
+                            "text": { "type": "string" },
+                            "lang": { "enum": ["hebrew", "aramaic", "unknown"] },
+                            "editorialNote": { "type": "boolean" },
+                            "highlight": { "type": "string" },
+                            "deletion": { "type": "boolean" },
+                            "supplied": { "type": "boolean" },
+                            "unclear": { "type": "boolean" },
+                            "lineBreak": { "type": "boolean" },
+                            "pageBreak": { "type": "string" },
+                            "biblicalQuote": {
+                              "type": "object",
+                              "properties": {
+                                "level": { "enum": ["exact", "minor-variant", "major-variant"] },
+                                "ref": { "type": "string" }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "diagnostics": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

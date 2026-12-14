@@ -1,0 +1,83 @@
+{
+  "edition": {
+    "title": "Yovlei Zohar",
+    "parasha": "Shemot",
+    "mode": "synoptic-online",
+    "baseOrder": "Mantua print",
+    "bibliographicSections": [
+      { "id": "A", "paragraphRange": { "start": 1, "end": 45 } },
+      { "id": "B", "paragraphRange": { "start": 67, "end": 95 } },
+      { "id": "C", "paragraphRange": { "start": 96, "end": 174 } },
+      { "id": "D", "paragraphRange": { "start": 175, "end": 256 } },
+      { "id": "I" },
+      { "id": "II" },
+      { "id": "III" },
+      { "id": "IV" },
+      { "id": "V" }
+    ]
+  },
+  "witnesses": [
+    { "siglum": "V5", "kind": "manuscript", "city": "Vatican", "shelfmark": "206", "family": "early-bibliographic" },
+    { "siglum": "P2", "kind": "manuscript", "city": "Paris", "shelfmark": "779", "family": "early-bibliographic" },
+    { "siglum": "MNT", "kind": "print", "city": "Mantua", "family": "print" }
+  ],
+  "units": [
+    {
+      "id": 1,
+      "title": "Unit 1",
+      "titleMarkers": { "asterisks": 1, "flowers": 0 },
+      "paragraphs": [
+        {
+          "globalNumber": 1,
+          "rows": [
+            {
+              "witness": "V5",
+              "language": "aramaic",
+              "tokens": [
+                { "text": "בראשית", "lang": "aramaic", "biblicalQuote": { "level": "exact", "ref": "Gen 1:1" } },
+                { "text": " ", "lang": "unknown" },
+                { "text": "אלה", "lang": "hebrew" },
+                { "text": " ", "lang": "unknown" },
+                { "text": "תוספת", "lang": "unknown", "supplied": true },
+                { "text": " ", "lang": "unknown" },
+                { "text": "[pb]", "lang": "unknown", "pageBreak": "m 2a" }
+              ]
+            },
+            {
+              "witness": "P2",
+              "language": "mixed",
+              "tokens": [
+                { "text": "בראשית", "lang": "aramaic" },
+                { "text": " ", "lang": "unknown" },
+                { "text": "אלה", "lang": "hebrew", "highlight": "yellow", "editorialNote": true },
+                { "text": " ", "lang": "unknown" },
+                { "text": "|", "lang": "unknown", "lineBreak": true },
+                { "text": " ", "lang": "unknown" },
+                { "text": "ישראל", "lang": "hebrew" }
+              ]
+            }
+          ]
+        },
+        {
+          "globalNumber": 2,
+          "rows": [
+            {
+              "witness": "MNT",
+              "language": "aramaic",
+              "tokens": [
+                { "text": "מלה", "lang": "aramaic" },
+                { "text": " ", "lang": "unknown" },
+                { "text": "מחק", "lang": "unknown", "deletion": true },
+                { "text": " ", "lang": "unknown" },
+                { "text": "{...}", "lang": "unknown", "unclear": true }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagnostics": [
+    "Sample file only. Replace with imported synoptic dataset."
+  ]
+}
